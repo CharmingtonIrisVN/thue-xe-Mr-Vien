@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --travel-red: #DC2626;
+  --premium-red: #991B1B;
+  --deep-ocean: #062443;
+  --ocean-blue: #0284C7;
+  --coastal-cyan: #06B6D4;
+  --sunshine-gold: #FBBF24;
+  --eco-green: #059669;
+  --ice-blue: #F0F9FF;
+  --pure-white: #FFFFFF;
+  --text-dark: #1E293B;
+  --border-hairline: rgba(6, 36, 67, 0.1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--pure-white);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    font-family: 'JetBrains Mono', 'Be Vietnam Pro', monospace;
+  }
+}
+
+/* Ocean Gradient & Subtle Coastal Motion */
+.ocean-gradient {
+  background: linear-gradient(135deg, #062443 0%, #034078 52%, #0284C7 100%);
+}
+
+.red-gradient {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%);
+}
+
+.coastal-glass {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+@keyframes gentle-wave {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-24px);
+  }
+}
+
+.animate-wave-slow {
+  animation: gentle-wave 12s ease-in-out infinite;
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-section-enter {
+  animation: fade-slide-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-wave-slow,
+  .animate-section-enter {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

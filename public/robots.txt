@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Sitemap sẽ được bổ sung đường dẫn tên miền chính thức khi triển khai thực tế
+# Sitemap: https://your-confirmed-domain.vn/sitemap.xml

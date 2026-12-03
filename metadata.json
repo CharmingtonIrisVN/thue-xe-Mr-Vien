@@ -1,0 +1,6 @@
+{
+  "name": "Xe Điện Du Lịch Vũng Tàu – Coastal Travel",
+  "description": "Website giới thiệu dịch vụ cho thuê xe điện tham quan và xe du lịch 4, 7, 16, 29 chỗ tại Vũng Tàu – Vi vu Vũng Tàu, trọn vẹn mọi hành trình.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
